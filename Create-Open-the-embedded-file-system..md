@@ -6,7 +6,7 @@
 
 <div class="entry-content">
 
-The access to the embedded file system provided by [DidiSoft EmbeddedFS](/embeddedfs) is performed via the constructors of the **EmDriveInfo** class. This article illustrates how to create or open an embedded file system.
+The access to the embedded file system provided by [DidiSoft EmbeddedFS](https://github.com/didisoft/embeddedfs) is performed via the constructors of the **EmDriveInfo** class. This article illustrates how to create or open an embedded file system.
 
 **Table of contents**
 
@@ -279,6 +279,6 @@ Console.WriteLine(drive2.AvailableFreeSpace); EmDirectoryInfo rootDir = drive2.R
 
 This page is a starting point for using the embedded file system API offered by EmbeddedFS.dll.
 
-Probably from here, you can visit the chapters for working with files and [folders](/embeddedfs/examples/folder/).
+Probably from here, you can visit the chapters for working with files and [folders](https://github.com/didisoft/embeddedfs/wiki/Working-with-folders).
 
 </div>
